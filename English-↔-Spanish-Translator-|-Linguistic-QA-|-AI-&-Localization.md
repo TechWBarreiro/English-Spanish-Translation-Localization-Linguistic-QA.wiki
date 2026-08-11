@@ -1,1 +1,3 @@
-Translation, editing, and language-quality work focused on accuracy, naturalness, terminology, and cultural context.
+# Translation, Localization & Linguistic Quality
+
+English ↔ Spanish language work combining translation expertise with technical writing, localization, AI evaluation, and rigorous quality assurance.
