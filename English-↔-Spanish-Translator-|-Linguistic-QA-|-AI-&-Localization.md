@@ -3,8 +3,8 @@
 English ↔ Spanish language work combining translation expertise with technical writing, localization, AI evaluation, and rigorous quality assurance.
 
 ## Language Pair
-English ↔ Spanish
+English ↔ Spanish, French→Spanish, French→English
 
-## Specializations
-Technical · Localization · AI · General · Legal
+## Specialization
+Technical · Localization · AI · General · Legal · Financial  
 
