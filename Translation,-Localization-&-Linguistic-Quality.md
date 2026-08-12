@@ -1,0 +1,1 @@
+English ↔ Spanish language work combining translation expertise with technical writing, localization, AI evaluation, and rigorous quality assurance.
