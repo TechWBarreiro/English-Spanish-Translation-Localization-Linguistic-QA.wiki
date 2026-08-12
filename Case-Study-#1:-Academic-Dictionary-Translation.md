@@ -61,3 +61,4 @@ This project demonstrates my ability to work with specialized, research-intensiv
 It also reflects my broader specialization in the intersection of translation, language technology, machine translation, and AI, areas that have become central to my professional work in technical writing and AI language evaluation.
 
 ## Translation
+[Academic reference translation: Ethics in the translation professions](https://github.com/TechWBarreiro/English-Spanish-Translation-Localization-Linguistic-QA/wiki/Academic-Reference-Translation)
