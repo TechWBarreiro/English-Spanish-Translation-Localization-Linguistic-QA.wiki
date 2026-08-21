@@ -4,7 +4,7 @@ Translation Studies · Ethics · Machine Translation
 Joss Moorkens — Dublin City University
 
 ## Project Overview
-This project involved translating an academic reference entry on ethics in the translation professions from English into Spanish. 
+This project involved translating an academic reference entry on Ethics in the Translation Professions from English into Spanish. 
  
 The text examines ethical questions affecting translators, translation organizations, translation technologies, and translation scholars. It incorporates specialized terminology from translation studies, philosophy, technology ethics, copyright, machine translation, and AI-related research.  
 
@@ -20,7 +20,7 @@ The source combines terminology from several academic disciplines, including:
 * Research methodology
 * Technology ethics
 
-Terminological consistency was therefore essential, particularly for concepts that recur throughout the entry.
+Terminological consistency was therefore essential, particularly for recurring concepts throughout the entry.
 
 For example, the text distinguishes between concepts such as:
 * Metaethics= Metaética
