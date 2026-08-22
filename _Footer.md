@@ -3,12 +3,10 @@
 <div align="center">
 
 **Brenda Barreiro**  
-English ↔ Spanish Translator · AI & Localization · Linguistic QA
+`EN ↔ ES` · `Translation` · `Localization` · `Linguistic QA` · `AI`
 
-[Home](Home) · [About](About) · [Contact](Contact)
+[Home](Home) · [Projects](Projects) · [About](About) · [Contact](Contact)
 
----
-
-© 2026 Brenda Barreiro · Translation & Linguistic Quality Portfolio
+Built with GitHub Wiki · © 2026 Brenda Barreiro
 
 </div>
