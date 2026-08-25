@@ -32,7 +32,7 @@ Academic translation focused on translation ethics, terminology, and language te
 
 Audiovisual translation focused on scientific communication, spoken language, tone, and audience adaptation.
 
-[View Case Study →](https://github.com/TechWBarreiro/English-Spanish-Translation-Localization-Linguistic-QA/wiki/3.1-Case-Study%232:-The-Power-of-the-Placebo-Effect)
+[View Case Study →](https://github.com/TechWBarreiro/English-Spanish-Translation-Localization-Linguistic-QA/wiki/2.2-Case-Study%232:-The-Power-of-the-Placebo-Effect)
 
 ---
 
