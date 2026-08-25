@@ -1,4 +1,4 @@
-## 3.1 Academic Dictionary Translation
+## 2.1 Academic Dictionary Translation
 
 > ACADEMIC TRANSLATION: ETHICS IN THE TRANSLATION PROFESSIONS  
 > English → Spanish  
